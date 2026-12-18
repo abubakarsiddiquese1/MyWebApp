@@ -1,0 +1,78 @@
+﻿@using MyWebApp.Dto
+@model UserDto
+
+@{
+    ViewData["Title"] = "Login";
+}
+
+<link rel="stylesheet" href="~/css/Login.css" asp-append-version="true" />
+
+<div class="container d-flex justify-content-center align-items-center py-4">
+
+    <div class="login-card">
+
+        <div class="text-center mb-4">
+            <h2>Welcome Back</h2>
+            <p>Please login to your account</p>
+        </div>
+        <div>@ViewBag.SuccessMessage</div> 
+        <div>@ViewBag.ErrorMessage</div>
+        <form  asp-action="LoginUser">
+
+            <!-- Username -->
+            <div class="mb-3">
+                <label class="form-label">Username</label>
+                <input type="text"
+                       name="Username"
+                       class="form-control"
+                       placeholder="Enter your username"
+                       required asp-for="Username"/>
+            </div>
+
+            <!-- Email -->
+            <div class="mb-3">
+                <label class="form-label">Email Address</label>
+                <input type="email"
+                       name="Email"
+                       class="form-control"
+                       placeholder="Enter your email"
+                       required asp-for="Email"/>
+            </div>
+
+            <!-- Password -->
+            <div class="mb-3">
+                <label class="form-label">Password</label>
+                <input type="password"
+                       name="Password"
+                       class="form-control"
+                       placeholder="Enter your password"
+                       required asp-for="Password"/>
+            </div>
+
+            <!-- Remember Me -->
+            <div class="mb-3 form-check">
+                <input type="checkbox"
+                       class="form-check-input"
+                       id="rememberMe"
+                       name="RememberMe"
+                       value="true" />
+
+                <label class="form-check-label" for="rememberMe">
+                    Remember Me
+                </label>
+            </div>
+
+            <!-- Login Button -->
+            <input type="submit" class="btn btn-primary w-100 py-2" value="Login">
+                
+
+            <p class="text-center mt-3 mb-0">
+                Don't have an account?
+                <a asp-controller="Auth"
+                   asp-action="Registration">Register</a>
+            </p>
+
+        </form>
+
+    </div>
+</div>

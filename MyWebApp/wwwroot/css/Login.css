@@ -1,0 +1,183 @@
+﻿
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Permanent+Marker&family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* Global Styling */
+* {
+    box-sizing: border-box;
+}
+
+html, body {
+    min-height: 100%;
+    margin: 0;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    color: #ffffff;
+    background-color: #111111;
+    background-image: radial-gradient(circle at 20% 20%, rgba(255, 0, 128, .18), transparent 30%), radial-gradient(circle at 85% 80%, rgba(0, 255, 180, .15), transparent 30%), radial-gradient(circle at 80% 10%, rgba(255, 210, 0, .12), transparent 25%);
+}
+
+/* Main Content */
+main {
+    flex: 1 0 auto;
+    position: relative;
+    z-index: 1;
+}
+
+/* Login Container */
+.login-card {
+    width: 400px;
+    padding: 40px;
+    background: #202020;
+    border: 2px solid #faff00;
+    border-radius: 5px;
+    box-shadow: 8px 8px 0 #ff0080, 14px 14px 0 #00f5b8;
+    transition: .3s ease;
+}
+
+    .login-card:hover {
+        transform: translate(-3px, -3px);
+        box-shadow: 11px 11px 0 #ff0080, 17px 17px 0 #00f5b8;
+    }
+
+    /* Heading */
+    .login-card h2 {
+        font-family: 'Permanent Marker', cursive;
+        font-size: 32px;
+        color: #faff00 !important;
+        letter-spacing: 1px;
+        text-shadow: 3px 3px 0 #ff0080, 5px 5px 0 #111111;
+    }
+
+    .login-card p {
+        color: #bcbcbc !important;
+        font-size: 13px;
+    }
+
+    /* Labels */
+    .login-card .form-label {
+        color: #00f5b8 !important;
+        font-size: 12px;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+
+    /* Input Fields */
+    .login-card .form-control {
+        background: #111111 !important;
+        color: #ffffff !important;
+        border: 2px solid #555555 !important;
+        border-radius: 4px;
+        padding: 14px;
+        font-size: 14px;
+        transition: .3s ease;
+    }
+
+        .login-card .form-control::placeholder {
+            color: #858585;
+        }
+
+        .login-card .form-control:focus {
+            background: #111111 !important;
+            border-color: #ff0080 !important;
+            box-shadow: 0 0 0 3px rgba(255,0,128,.15), 0 0 15px rgba(255,0,128,.3) !important;
+        }
+
+    /* Remember Me */
+    .login-card .form-check-label {
+        color: #bcbcbc !important;
+    }
+
+    .login-card .form-check-input {
+        background-color: #111111;
+        border-color: #00f5b8;
+    }
+
+        .login-card .form-check-input:checked {
+            background-color: #ff0080;
+            border-color: #ff0080;
+        }
+
+    /* Login Button */
+    .login-card .btn-primary {
+        background: #faff00 !important;
+        color: #111111 !important;
+        border: 2px solid #faff00 !important;
+        border-radius: 4px;
+        font-family: 'Bebas Neue', sans-serif;
+        font-size: 23px;
+        letter-spacing: 2px;
+        padding: 10px !important;
+        box-shadow: 5px 5px 0 #ff0080 !important;
+        transition: .2s ease;
+    }
+
+        .login-card .btn-primary:hover {
+            background: #ff0080 !important;
+            color: #ffffff !important;
+            border-color: #ff0080 !important;
+            transform: translate(3px, 3px);
+            box-shadow: 2px 2px 0 #00f5b8 !important;
+        }
+
+    /* Register Link */
+    .login-card a {
+        color: #faff00 !important;
+        font-weight: 800;
+        text-decoration: none;
+    }
+
+        .login-card a:hover {
+            color: #ff0080 !important;
+            text-decoration: underline !important;
+        }
+
+/* Footer */
+footer.footer {
+    position: static !important;
+    width: 100%;
+    flex-shrink: 0;
+    margin-top: auto !important;
+    padding: 20px 0 !important;
+    background: #111111 !important;
+    color: #bcbcbc !important;
+    border-top: 1px solid #444444 !important;
+    text-align: center !important;
+    z-index: 2;
+}
+
+    footer.footer .container {
+        display: block !important;
+        text-align: center !important;
+    }
+
+    footer.footer p {
+        margin: 0 !important;
+        text-align: center !important;
+    }
+
+    footer.footer a {
+        color: #faff00 !important;
+        text-decoration: none;
+    }
+
+        footer.footer a:hover {
+            color: #ff0080 !important;
+        }
+
+/* Responsive */
+@media (max-width: 480px) {
+    .login-card {
+        width: 95%;
+        padding: 25px;
+    }
+
+        .login-card h2 {
+            font-size: 26px;
+        }
+}
