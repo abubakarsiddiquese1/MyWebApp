@@ -36,3 +36,27 @@ body {
 .form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
   text-align: start;
 }
+
+
+.navbar {
+    background: #151515 !important;
+}
+
+.navbar-brand {
+    color: #ffffff !important;
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+.navbar-nav .nav-link {
+    color: #bdbdbd !important;
+    font-weight: 500;
+    padding: 10px 18px;
+    transition: 0.3s ease;
+}
+
+    .navbar-nav .nav-link:hover {
+        color: #ffffff !important;
+        background: #292929;
+        border-radius: 8px;
+    }
